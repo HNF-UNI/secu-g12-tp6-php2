@@ -1,0 +1,79 @@
+/* tableau au milieu avec margin auto (slide 58 cours css) */
+#table_container {
+	width: 80%;
+	margin: auto;
+	font-family: Calibri, Arial, sans-serif;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+td, th {
+	border: 1px solid #ddd;
+	padding: 8px;
+}
+
+th {
+	background-color: #037dc0;
+	color: white;
+}
+
+.col_number {
+	width: 10%;
+	text-align: center;
+}
+
+.col_text {
+	width: 35%;
+}
+
+.col_chkbox {
+	width: 10%;
+	text-align: center;
+}
+
+/* espace resume, flexbox space-between slide 94 */
+#container_summary {
+	display: flex;
+	justify-content: space-between;
+	background-color: #efefef;
+	border: 1px solid #ddd;
+	padding: 0 10px;
+	color: #333;
+}
+
+#container_summary p {
+	margin: 8px 0;
+}
+
+#container_btn {
+	text-align: right;
+	border: 1px solid #ddd;
+	padding: 10px;
+}
+
+/* les forms sont des blocs, inline-block pour les mettre sur la meme ligne slide 62 */
+#container_btn form {
+	display: inline-block;
+}
+
+.btn-add, .btn-del, .btn-consol {
+	color: white;
+	font-weight: bold;
+	border: none;
+	padding: 6px 8px;
+}
+
+.btn-add {
+	background-color: #05b505;
+}
+
+.btn-del {
+	background-color: red;
+}
+
+.btn-consol {
+	background-color: #bb8b02;
+}
