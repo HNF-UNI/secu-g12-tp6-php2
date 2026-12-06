@@ -77,3 +77,28 @@ th {
 .btn-consol {
 	background-color: #bb8b02;
 }
+
+/* page du formulaire */
+#form_container {
+	width: 360px;
+	margin: 20px auto;
+	border: 2px solid black;
+	padding: 10px 20px;
+}
+
+#form_container input {
+	width: 180px;
+}
+
+/* annuler a cote de ajouter */
+#form_container form {
+	display: inline-block;
+}
+
+.btn-form {
+	background-color: #037dc0;
+	color: white;
+	font-weight: bold;
+	border: none;
+	padding: 8px 20px;
+}

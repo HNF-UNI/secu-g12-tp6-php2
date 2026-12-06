@@ -1,11 +1,18 @@
 <?php
-// tableau de personnes, chaque personne est un tableau associatif (slide 64)
-$persons = [
-	["nom" => "nom1", "prenom" => "prenom1", "points" => 5],
-	["nom" => "nom2", "prenom" => "prenom2", "points" => 10],
-	["nom" => "nom3", "prenom" => "prenom3", "points" => 15]
-];
+// on lance la session avant le html (slide 125)
+session_start();
 
+// la 1ere fois persons n'existe pas encore dans la session, isset slide 130
+if (!isset($_SESSION["persons"])) {
+	// tableau de personnes, chaque personne est un tableau associatif (slide 64)
+	$_SESSION["persons"] = [
+		["nom" => "nom1", "prenom" => "prenom1", "points" => 5],
+		["nom" => "nom2", "prenom" => "prenom2", "points" => 10],
+		["nom" => "nom3", "prenom" => "prenom3", "points" => 15]
+	];
+}
+
+$persons = $_SESSION["persons"];
 $lignes = 0;
 $points = 0;
 ?>
